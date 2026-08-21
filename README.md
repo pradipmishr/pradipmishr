@@ -11,7 +11,7 @@
 
 - 🤝 I’m looking for help with **system design, scalability, and cloud-native development**
 
-- 👨‍💻 All of my projects are available at [pradipmishra.com.np](pradipmishra.com.np)
+- 👨‍💻 Checkout my portfolio at [pradipmishra.com.np](pradipmishra.com.np)
 
 - 💬 Ask me about **Java, Spring Boot, REST APIs, backend development, and PostgreSQL**
 
