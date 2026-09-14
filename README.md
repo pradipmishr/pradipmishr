@@ -15,7 +15,7 @@
 
 - 💬 Ask me about **Java, Spring Boot, REST APIs, backend development, and PostgreSQL**
 
-- 📫 How to reach me **mishrapradip003@gmail.com**
+- 📫 How to reach me **me@pradipmishra.com.np**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
